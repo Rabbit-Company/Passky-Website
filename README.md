@@ -5,6 +5,13 @@
 [![GitHub forks](https://img.shields.io/github/forks/Rabbit-Company/Passky-Website?style=for-the-badge)](https://github.com/Rabbit-Company/Passky-Website/network)
 [![GitHub license](https://img.shields.io/github/license/Rabbit-Company/Passky-Website?color=blue&style=for-the-badge)](https://github.com/Rabbit-Company/Passky-Website/blob/main/LICENSE)
 
+> [!WARNING]
+> **This project is deprecated and archived.** The Passky web vault is now part of [Passky Client](https://github.com/Rabbit-Company/Passky-Client), one app for Windows, macOS, Linux, Android, Chrome, Firefox and the web. This repository gets no more updates or fixes.
+>
+> Get Passky 10 from [passky.org/download](https://passky.org/download). It signs in to your existing account with the same username and master password. It then offers to upgrade your account security, and after that apps older than version 10 can no longer sign in, so update all your devices first.
+>
+> The web vault at [vault.passky.org](https://vault.passky.org) now runs Passky Client. To host it yourself, use `Passky_<version>_web.zip` from the [Passky Client releases](https://github.com/Rabbit-Company/Passky-Client/releases).
+
 ### [Download from Official Website](https://passky.org/download)
 
 ## Passky Clients
